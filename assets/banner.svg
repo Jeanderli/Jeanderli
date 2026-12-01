@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Jeanderli Mendoza — Software Engineering Student">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05080f"/>
+      <stop offset="1" stop-color="#0b1424"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#00e5ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#00e5ff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <style>
+      .t1{font:700 54px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:2px}
+      .t2{font:500 20px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#9fb3c8;letter-spacing:1px}
+      .mono{font:500 15px 'JetBrains Mono',Consolas,'Courier New',monospace;fill:#00e5ff}
+      .eye{animation:blink 4s infinite;transform-origin:center;transform-box:fill-box}
+      .led{animation:pulse 1.6s ease-in-out infinite}
+      .scan{animation:scan 3.2s linear infinite}
+      .float{animation:float 4s ease-in-out infinite}
+      .dash{stroke-dasharray:6 10;animation:flow 1.2s linear infinite}
+      .cursor{animation:pulse 1s steps(1) infinite}
+      @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(0.1)}}
+      @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.25}}
+      @keyframes scan{0%{transform:translateY(0)}100%{transform:translateY(88px)}}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+      @keyframes flow{to{stroke-dashoffset:-32}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+
+  <!-- circuitos -->
+  <g fill="none" stroke="#00e5ff" stroke-opacity="0.45" stroke-width="2">
+    <path class="dash" d="M0 300 H200 L220 290 H560"/>
+    <path class="dash" d="M1200 70 H1100 L1070 100 H980"/>
+    <path class="dash" d="M1200 270 H1060 L1030 240 H960" stroke="#7c4dff" stroke-opacity="0.6"/>
+  </g>
+  <g fill="#00e5ff">
+    <circle cx="560" cy="290" r="4"/>
+    <circle cx="980" cy="100" r="4"/>
+    <circle cx="960" cy="240" r="4" fill="#7c4dff"/>
+  </g>
+
+  <!-- robot -->
+  <g class="float">
+    <circle cx="1040" cy="165" r="120" fill="url(#glow)"/>
+    <line x1="1040" y1="62" x2="1040" y2="88" stroke="#9fb3c8" stroke-width="4" stroke-linecap="round"/>
+    <circle class="led" cx="1040" cy="56" r="8" fill="#7c4dff"/>
+    <circle class="led" cx="1040" cy="56" r="14" fill="#7c4dff" opacity="0.35" filter="url(#soft)"/>
+    <rect x="968" y="88" width="144" height="112" rx="26" fill="#111c2e" stroke="#00e5ff" stroke-width="3"/>
+    <rect x="958" y="128" width="10" height="34" rx="4" fill="#00e5ff" opacity="0.7"/>
+    <rect x="1112" y="128" width="10" height="34" rx="4" fill="#00e5ff" opacity="0.7"/>
+    <rect x="984" y="104" width="112" height="80" rx="16" fill="#05080f"/>
+    <g fill="#00e5ff">
+      <rect class="eye" x="1006" y="126" width="22" height="22" rx="6"/>
+      <rect class="eye" x="1052" y="126" width="22" height="22" rx="6"/>
+    </g>
+    <path d="M1018 164 Q1040 176 1062 164" fill="none" stroke="#00e5ff" stroke-width="3" stroke-linecap="round"/>
+    <clipPath id="screen"><rect x="984" y="104" width="112" height="80" rx="16"/></clipPath>
+    <rect class="scan" clip-path="url(#screen)" x="984" y="100" width="112" height="3" fill="#00e5ff" opacity="0.35"/>
+    <rect x="1000" y="206" width="80" height="40" rx="12" fill="#111c2e" stroke="#00e5ff" stroke-width="2"/>
+    <circle cx="1022" cy="226" r="5" fill="#00e5ff"/>
+    <circle class="led" cx="1040" cy="226" r="5" fill="#7c4dff"/>
+    <circle cx="1058" cy="226" r="5" fill="#00e5ff" opacity="0.5"/>
+  </g>
+
+  <!-- texto -->
+  <text x="70" y="92" class="mono">&gt; whoami<tspan class="cursor">_</tspan></text>
+  <text x="68" y="158" class="t1" fill="url(#txt)">JEANDERLI MENDOZA</text>
+  <text x="70" y="198" class="t2">Software Engineering Student · Builder · Cuenca, Ecuador</text>
+  <g transform="translate(70 236)">
+    <rect width="150" height="32" rx="16" fill="none" stroke="#00e5ff" stroke-opacity="0.6"/>
+    <text x="75" y="21" text-anchor="middle" class="mono" style="font-size:13px">FULL-STACK</text>
+    <rect x="164" width="150" height="32" rx="16" fill="none" stroke="#00e5ff" stroke-opacity="0.6"/>
+    <text x="239" y="21" text-anchor="middle" class="mono" style="font-size:13px">BACKEND</text>
+    <rect x="328" width="170" height="32" rx="16" fill="none" stroke="#7c4dff" stroke-opacity="0.8"/>
+    <text x="413" y="21" text-anchor="middle" class="mono" style="font-size:13px;fill:#b39dff">FUTURE FOUNDER</text>
+  </g>
+</svg>
