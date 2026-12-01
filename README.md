@@ -14,15 +14,15 @@
 
 ```js
 const jeanderli = {
-  rol:        "Estudiante de Ingeniería de Software · 6.º semestre",
-  universidad:"Universidad Católica de Cuenca (UCACUE)",
-  ubicacion:  "Cuenca, Ecuador 🇪🇨",
-  enfoque:    ["Backend", "APIs REST", "Microservicios", "Full-stack"],
+  rol:          "Estudiante de Ingeniería de Software · 6.º semestre",
+  universidad:  "Universidad Católica de Cuenca (UCACUE)",
+  ubicacion:    "Cuenca, Ecuador",
+  enfoque:      ["Backend", "APIs REST", "Microservicios", "Full-stack"],
   construyendo: [
     "Sistema de gestión de flota para una empresa de transporte petrolero",
     "POS de escritorio para una panadería con facturación electrónica SRI",
   ],
-  meta:       "Fundar mi propia compañía de software",
+  meta:         "Fundar mi propia compañía de software",
   fuera_del_codigo: ["🏍️ moto", "🎹 piano", "🎸 guitarra", "🎬 animación"],
 };
 ```
